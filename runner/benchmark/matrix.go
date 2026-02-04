@@ -117,7 +117,7 @@ func ResolveTestRunsFromMatrix(c TestDefinition, testFileName string, config *Be
 		}
 
 		testParams[i] = TestRun{
-			ID:          id,
+			ID:          fmt.Sprintf("%s-%d", id, i),
 			Params:      *params,
 			OutputDir:   fmt.Sprintf("%s-%d", id, i),
 			Name:        params.Name,
